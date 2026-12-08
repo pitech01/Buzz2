@@ -17,8 +17,8 @@
     "@tailwindcss/forms": "0.4.0"
   },
   "scripts": {
-    "start": "node init && vite",
-    "build": "node init && vite build",
+    "start": "vite",
+    "build": "vite build",
     "serve": "vite preview"
   },
   "eslintConfig": {
